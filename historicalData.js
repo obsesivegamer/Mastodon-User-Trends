@@ -9277,7 +9277,10 @@ const historicalData = [
     "statuses": 1007913404,
     "statuses_at": "2026-12-09T01:20Z",
     "fedi_users": 8764899,
-    "fedi_instances": 8691
+    "fedi_instances": 8691,
+    "flags": [
+      "statuses"
+    ]
   },
   {
     "date": "2026-12-09",
@@ -9287,7 +9290,10 @@ const historicalData = [
     "statuses": 1011203527,
     "statuses_at": "2026-12-10T18:29Z",
     "fedi_users": 8779260,
-    "fedi_instances": 8670
+    "fedi_instances": 8670,
+    "flags": [
+      "statuses"
+    ]
   },
   {
     "date": "2026-12-10",
@@ -9298,5 +9304,15 @@ const historicalData = [
     "statuses_at": "2026-12-11T19:47Z",
     "fedi_users": 8787930,
     "fedi_instances": 8658
+  },
+  {
+    "date": "2026-12-11",
+    "total": 10279730,
+    "active": 704307,
+    "servers": 7031,
+    "statuses": 1017438240,
+    "statuses_at": "2026-12-12T18:29Z",
+    "fedi_users": 8788283,
+    "fedi_instances": 8649
   }
 ];
