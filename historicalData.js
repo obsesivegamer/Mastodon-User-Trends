@@ -9454,5 +9454,15 @@ const historicalData = [
     "statuses_at": "2026-12-26T10:14Z",
     "fedi_users": 8788504,
     "fedi_instances": 8699
+  },
+  {
+    "date": "2026-12-26",
+    "total": 10324816,
+    "active": 710388,
+    "servers": 7023,
+    "statuses": 1025446304,
+    "statuses_at": "2026-12-27T10:28Z",
+    "fedi_users": 8766238,
+    "fedi_instances": 8698
   }
 ];
